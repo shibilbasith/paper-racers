@@ -2,6 +2,8 @@
 
 *Small Cars. Big Friends. Real Fun.*
 
+**▶ Play it live:** [paper-racers.onrender.com](https://paper-racers.onrender.com/)
+
 A multiplayer miniature racing game that runs in the browser. Each track sits on a stylised 3D island built like a model on a tile, and the camera stays high above it so you can see the course while you drive. Up to 8 friends race together in a room.
 
 **Islands:** *Coastal Run* (beach straights, a lagoon bridge, mountain switchbacks) and *Summit Cliffs* (tall grey cliffs, a waterfall lagoon, a climb to the observatory with a tunnel). Pick one in the menu before creating a race; the host can switch islands in the lobby, and everyone in the room follows.
